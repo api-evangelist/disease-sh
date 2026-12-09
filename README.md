@@ -92,9 +92,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Disease Sh Agentic Access](https://apis.io/agentic-access/disease-sh/disease-sh-agentic-access/)
+- [disease.sh Agentic Access](https://apis.io/agentic-access/disease-sh/disease-sh-agentic-access/)
 
-#### JSON Schema (45)
+#### JSON Schema (76)
 
 The data models the API reads and writes.
 
@@ -123,14 +123,15 @@ The data models the API reads and writes.
 - [covidJHUCounty](https://apis.io/schemas/disease-sh/covidJHUCounty/)
 - [covidNYTCounty](https://apis.io/schemas/disease-sh/covidNYTCounty/)
 - [covidNYTState](https://apis.io/schemas/disease-sh/covidNYTState/)
-- …and 20 more published on APIs.io
+- …and 51 more published on APIs.io
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Api Context](https://apis.io/jsonld/disease-sh/api/)
 - [context Context](https://apis.io/jsonld/disease-sh/context/)
+- [Disease Sh Context](https://apis.io/jsonld/disease-sh/disease-sh-context/)
 
 #### Examples (12)
 
@@ -163,17 +164,32 @@ Postman and Open Collection request collections.
 - [disease.sh Docs - An open API for disease-related statistics COVID-19: Apple COVID-19: Worldometers API](https://apis.io/collections/disease-sh/open-disease-sh-covid-19-worldometers-api/)
 - [disease.sh Docs - An open API for disease-related statistics COVID-19: Apple Influenza: CDC API](https://apis.io/collections/disease-sh/open-disease-sh-influenza-cdc-api/)
 
-#### Governance rules (1)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [disease.sh Covid 19 Apple Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-apple-api-phrasing-overlay/)
+- [disease.sh Covid 19 Government Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-government-api-phrasing-overlay/)
+- [disease.sh Covid 19 Jhucsse Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-jhucsse-api-phrasing-overlay/)
+- [disease.sh Covid 19 Nyt Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-nyt-api-phrasing-overlay/)
+- [disease.sh Covid 19 Therapeutics Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-therapeutics-api-phrasing-overlay/)
+- [disease.sh Covid 19 Vaccine Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-vaccine-api-phrasing-overlay/)
+- [disease.sh Covid 19 Variants Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-variants-api-phrasing-overlay/)
+- [disease.sh Covid 19 Worldometers Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-covid-19-worldometers-api-phrasing-overlay/)
+- [disease.sh Influenza Cdc Api Phrasing Overlay](https://apis.io/overlays/disease-sh/disease-sh-influenza-cdc-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [disease.sh — jsonschema rules](https://apis.io/rules/disease-sh/disease-sh-jsonschema-spectral-rules/)
+- [disease.sh API Rules](https://apis.io/rules/disease-sh/disease-sh-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Disease Sh Domain Security](https://apis.io/security/disease-sh/disease-sh-domain-security/)
+- [disease.sh Domain Security](https://apis.io/security/disease-sh/disease-sh-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -199,22 +215,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://disease.sh/)
 - [Documentation](https://disease.sh/docs/)
-- [Terms of service](https://disease.sh/tos)
 
 ## API Evangelist rating
 
-**Kin Score 21.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 22.6** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 42.4 |
+| Contract quality | 50.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -237,8 +252,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 8.6** — Health
+**Regulatory alignment 3.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/disease-sh/](https://apis.io/providers/disease-sh/).
 
